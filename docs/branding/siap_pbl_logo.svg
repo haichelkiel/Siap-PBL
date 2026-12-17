@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <defs>
+    <linearGradient id="siapGrad" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#574F9D"/>
+      <stop offset="55%" stop-color="#435CC8"/>
+      <stop offset="100%" stop-color="#2B70FA"/>
+    </linearGradient>
+    <radialGradient id="siapGlow" cx="30" cy="24" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background gradient -->
+  <rect width="108" height="108" rx="24" fill="url(#siapGrad)"/>
+  <rect width="108" height="108" rx="24" fill="url(#siapGlow)"/>
+
+  <!-- Subtle outer geometric accent -->
+  <polygon points="54,10 92.1,32 92.1,76 54,98 15.9,76 15.9,32"
+           fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- Main Hexagon Frame (safe zone) -->
+  <polygon points="54,26 78.25,40 78.25,68 54,82 29.75,68 29.75,40"
+           fill="none" stroke="#FFFFFF" stroke-width="3.8" stroke-linejoin="round"/>
+
+  <!-- Idea / Bud Spark Accent (Coral) -->
+  <circle cx="54" cy="38.5" r="3.8" fill="#F1635E"/>
+
+  <!-- Sprout Leaves (Pertanian) -->
+  <path d="M53,55.5 C45,55.5 39,50.5 39,43 C46.5,43 52,48 53,55.5 Z" fill="#FFFFFF"/>
+  <path d="M55,54 C56,46 61.5,40.5 69.5,40.5 C69.5,48.5 63.5,54 55,54 Z" fill="#FFFFFF"/>
+
+  <!-- Sprout Stem -->
+  <line x1="54" y1="52.5" x2="54" y2="60.5" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- Approval Checkmark (Usulan PBL) -->
+  <polyline points="44.5,63.5 51.5,70.5 64.5,58.5"
+            fill="none" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

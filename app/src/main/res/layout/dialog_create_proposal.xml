@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="Form Usulan"
+                android:src="@drawable/ic_assignment"
+                app:tint="@color/pbl_primary" />
+
+            <TextView
+                android:id="@+id/tvFormProposalTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="Form Usulan Proyek PBL"
+                android:textColor="@color/text_title"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/ivCloseDialog"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="Tutup"
+                android:src="@drawable/ic_logout"
+                app:tint="@color/text_muted" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Isi formulir pengusulan proyek untuk ditinjau oleh Koordinator PBL &amp; Jurusan Politani Samarinda."
+            android:textColor="@color/text_muted"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="14dp"
+            android:background="@color/border_card" />
+
+        <!-- Judul Proyek -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Judul Usulan Proyek *"
+            android:textColor="@color/text_title"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etNewProposalTitle"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_edittext_normal"
+            android:hint="Contoh: Sistem IoT Greenhouse Bibit Kakao"
+            android:inputType="textCapSentences"
+            android:paddingHorizontal="10dp"
+            android:textColor="@color/text_main"
+            android:textSize="13sp" />
+
+        <!-- Kategori Proyek -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Kategori / Klaster Proyek *"
+            android:textColor="@color/text_title"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spNewProposalCategory"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_spinner"
+            android:paddingHorizontal="10dp"
+            android:spinnerMode="dropdown" />
+
+        <!-- Skema Proyek -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Skema Usulan *"
+            android:textColor="@color/text_title"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgScheme"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:checkedButton="@+id/rbKelompok"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbKelompok"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kelompok (3-5 Mhs)"
+                android:textSize="13sp" />
+
+            <RadioButton
+                android:id="@+id/rbMandiri"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="Mandiri"
+                android:textSize="13sp" />
+        </RadioGroup>
+
+        <!-- Mitra Eksternal / Pengaju -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Mitra / Pengaju (Opsional)"
+            android:textColor="@color/text_title"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etNewProposalPartner"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_edittext_normal"
+            android:hint="Contoh: PT Pupuk Kaltim / Internal Politani Samarinda"
+            android:inputType="textCapWords"
+            android:paddingHorizontal="10dp"
+            android:textColor="@color/text_main"
+            android:textSize="13sp" />
+
+        <!-- Anggota Tim -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Anggota Tim (Nama &amp; NIM)"
+            android:textColor="@color/text_title"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etNewProposalMembers"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_edittext_normal"
+            android:hint="Contoh: Siti Rahmawati (H231600142), Budi Santoso (H231400015)"
+            android:inputType="text"
+            android:paddingHorizontal="10dp"
+            android:textColor="@color/text_main"
+            android:textSize="13sp" />
+
+        <!-- Calon Dosen Pembimbing / Manpro -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Calon Dosen Pembimbing / Manpro *"
+            android:textColor="@color/text_title"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spNewProposalAdvisor"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_spinner"
+            android:paddingHorizontal="10dp"
+            android:spinnerMode="dropdown" />
+
+        <!-- Durasi / Semester -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Durasi / Periode Semester *"
+            android:textColor="@color/text_title"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spNewProposalDuration"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_spinner"
+            android:paddingHorizontal="10dp"
+            android:spinnerMode="dropdown" />
+
+        <!-- Latar Belakang Masalah -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Latar Belakang &amp; Permasalahan *"
+            android:textColor="@color/text_title"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etNewProposalBackground"
+            android:layout_width="match_parent"
+            android:layout_height="84dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_edittext_normal"
+            android:gravity="top|start"
+            android:hint="Jelaskan masalah nyata atau kebutuhan mitra/kampus yang ingin diselesaikan..."
+            android:inputType="textMultiLine"
+            android:padding="10dp"
+            android:textColor="@color/text_main"
+            android:textSize="13sp" />
+
+        <!-- Solusi yang Diusulkan -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Solusi &amp; Rencana Kerja *"
+            android:textColor="@color/text_title"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etNewProposalSolution"
+            android:layout_width="match_parent"
+            android:layout_height="84dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_edittext_normal"
+            android:gravity="top|start"
+            android:hint="Jelaskan spesifikasi teknis aplikasi, alat, atau produk yang akan dibuat..."
+            android:inputType="textMultiLine"
+            android:padding="10dp"
+            android:textColor="@color/text_main"
+            android:textSize="13sp" />
+
+        <!-- Luaran Target -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Target Luaran PBL *"
+            android:textColor="@color/text_title"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/cbOutcomeApp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Aplikasi / Sistem / Hardware Siap Uji"
+            android:textSize="13sp" />
+
+        <CheckBox
+            android:id="@+id/cbOutcomeReport"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Laporan Akhir Proyek &amp; Poster Pamer.in"
+            android:textSize="13sp" />
+
+        <CheckBox
+            android:id="@+id/cbOutcomeHki"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Pendaftaran Hak Cipta (HKI) / Publikasi"
+            android:textSize="13sp" />
+
+        <!-- Lampiran Berkas -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_notice_box"
+            android:padding="12dp">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:contentDescription="Berkas"
+                android:src="@drawable/ic_check_circle"
+                app:tint="@color/status_approved" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="Dokumen proposal TOR_PBL_Politani_Samarinda.pdf terlampir otomatis"
+                android:textColor="@color/text_muted"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCancelProposal"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_outline_purple"
+                android:text="Batal"
+                android:textAllCaps="false"
+                android:textColor="@color/pbl_primary"
+                android:textSize="13sp"
+                app:backgroundTint="@null" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSubmitProposal"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_primary"
+                android:text="Kirim Usulan"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                app:backgroundTint="@null" />
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

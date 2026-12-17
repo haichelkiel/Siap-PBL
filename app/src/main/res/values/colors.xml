@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- SIAP-PBL Primary Colors -->
+    <color name="pbl_primary">#574F9D</color>
+    <color name="pbl_primary_dark">#473F8A</color>
+    <color name="pbl_primary_light">#EEEDF7</color>
+    <color name="pbl_accent">#7C4DFF</color>
+    <color name="pbl_royal_blue">#2B70FA</color>
+    <color name="pbl_royal_blue_dark">#1E40AF</color>
+    <color name="pbl_coral">#F1635E</color>
+
+    <!-- Pamer.in Showcase Colors -->
+    <color name="pamerin_dark">#090E1A</color>
+    <color name="pamerin_card_dark">#111827</color>
+    <color name="pamerin_blue">#0D6EFD</color>
+    <color name="pamerin_blue_soft">#EBF3FF</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_page">#F6F7FB</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_notice">#F2F4F7</color>
+    <color name="bg_disabled">#EEEEEE</color>
+
+    <!-- Text Colors -->
+    <color name="text_main">#212529</color>
+    <color name="text_title">#1E293B</color>
+    <color name="text_navy">#0E1133</color>
+    <color name="text_muted">#64748B</color>
+    <color name="text_light">#94A3B8</color>
+    <color name="text_red_link">#D32F2F</color>
+
+    <!-- Borders & Dividers -->
+    <color name="border_light">#E2E8F0</color>
+    <color name="border_card">#E5E7EB</color>
+    <color name="border_input_error">#EF4444</color>
+
+    <!-- Status Badges -->
+    <color name="status_approved">#10B981</color>
+    <color name="status_pending">#F59E0B</color>
+    <color name="status_rejected">#EF4444</color>
+    <color name="status_info">#3B82F6</color>
+</resources>

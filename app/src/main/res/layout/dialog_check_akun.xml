@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Diagnostik Akun SIAP-PBL"
+        android:textColor="@color/text_title"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Periksa status akun Internal, Eksternal, atau PMM pada sistem Politeknik Pertanian Negeri Samarinda."
+        android:textColor="@color/text_muted"
+        android:textSize="12.5sp" />
+
+    <Spinner
+        android:id="@+id/spCheckAccountType"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_spinner_login"
+        android:paddingStart="10dp"
+        android:paddingEnd="32dp"
+        android:spinnerMode="dropdown" />
+
+    <EditText
+        android:id="@+id/etCheckAccountInput"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_edittext_normal"
+        android:hint="Masukkan NIM / NIK / Email terdaftar"
+        android:inputType="text"
+        android:paddingHorizontal="10dp"
+        android:textColor="@color/text_main"
+        android:textSize="13.5sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRunCheckAccount"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/btn_primary"
+        android:text="Periksa Status Akun"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        app:backgroundTint="@null" />
+
+    <LinearLayout
+        android:id="@+id/resultCheckContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:background="@drawable/bg_notice_box"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvCheckAccountResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="2dp"
+            android:text="Status akun..."
+            android:textColor="@color/text_main"
+            android:textSize="12.5sp" />
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCloseCheckAccount"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginTop="8dp"
+        android:text="Tutup"
+        android:textColor="@color/pbl_primary" />
+</LinearLayout>

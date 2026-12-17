@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">SIAP-PBL Politani Samarinda</string>
+    <string name="campus_name">Politeknik Pertanian Negeri Samarinda</string>
+    <string name="campus_short">Politani Samarinda</string>
+    <string name="campus_address">Jl. Samratulangi, Sungai Keledang, Samarinda Seberang, Kalimantan Timur 75131</string>
+    <string name="campus_email">siap-pbl@politanisamarinda.ac.id</string>
+
+    <string name="siap_pbl_title">SIAP-PBL</string>
+    <string name="siap_pbl_subtitle">Sistem Informasi Aktivitas Proyek PBL</string>
+    <string name="siap_pbl_long_title">Sistem Informasi Aktivitas Proyek</string>
+    <string name="project_based_learning">Project Based Learning</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_tentang">Tentang</string>
+    <string name="nav_register_eksternal">Register Eksternal</string>
+    <string name="nav_login">Login</string>
+    <string name="nav_usulan">Usulan Mahasiswa</string>
+    <string name="nav_showcase">Showcase PBL</string>
+
+    <!-- Home / Hero -->
+    <string name="get_it_done_with">Get it done with</string>
+    <string name="product_based_learning">Product-Based Learning</string>
+    <string name="pbl_hero_desc">Project-based learning is a method of instruction in which students are given a challenging question to answer or problem to be solved.</string>
+    <string name="btn_showcase_pbl">Showcase PBL</string>
+
+    <!-- Academic Excellence & Business Partnership -->
+    <string name="academic_excellence">ACADEMIC EXCELLENCE</string>
+    <string name="insan_perguruan_tinggi">Insan Perguruan Tinggi</string>
+    <string name="dosen_perguruan_tinggi">Dosen Perguruan Tinggi</string>
+    <string name="business_partnership">BUSINESS PARTNERSHIP</string>
+    <string name="industri_title">Industri</string>
+    <string name="industri_subtitle">Perusahaan swasta, BUMN/D, LSM, Asosiasi dan sejenisnya</string>
+
+    <!-- Login -->
+    <string name="pilih_jenis_user">Pilih Jenis User</string>
+    <string name="id_learning">ID Learning</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="reset_password_eksternal">Reset Password Eksternal</string>
+    <string name="check_akun_login">Check Akun Login for Detect Problem</string>
+    <string name="panduan_penggunaan">Panduan Penggunaan SIAP-PBL</string>
+    <string name="privacy_notice">Privacy Notice</string>
+
+    <!-- Registration -->
+    <string name="breadcrumb_registrasi">Login &gt; Registrasi</string>
+    <string name="form_registrasi_eksternal">Form Registrasi Pihak Eksternal</string>
+    <string name="registrasi_sebagai">Registrasi Sebagai</string>
+    <string name="opt_pilih_tipe">-- Pilih Tipe Registrasi --</string>
+    <string name="opt_mitra_industri">Mitra Industri</string>
+    <string name="opt_mahasiswa_campus">Mahasiswa Politani Samarinda</string>
+    <string name="opt_dosen">Dosen / Manpro Politani Samarinda</string>
+
+    <!-- Mitra Industri Form -->
+    <string name="form_mitra_title">Form Registrasi sebagai Mitra Industri</string>
+    <string name="hint_ktp">Masukan Nomor KTP</string>
+    <string name="helper_ktp">Masukkan 16 digit nomor KTP/NIK</string>
+    <string name="hint_nama">Masukan Nama Anda</string>
+    <string name="hint_instansi_mitra">Masukan Instansi atau Perusahaan Tempat Anda Bekerja atau Unit di Politani Samarinda</string>
+    <string name="hint_jabatan_mitra">Masukan Jabatan Anda Saat Ini atau Mahasiswa / Dosen (Civitas Politani)</string>
+    <string name="hint_email">Masukan Email Aktif Anda</string>
+    <string name="helper_password">Password: 8 letters, Uppercase, Lettercase, &amp; Number</string>
+    <string name="label_ulangi_sandi">Ulangi Kata Sandi :</string>
+    <string name="label_kata_sandi">Kata Sandi :</string>
+    <string name="notice_mitra">Data akan menunggu persetujuan dari pihak Politeknik Pertanian Negeri Samarinda, Bapak/Ibu dapat menunggu 1 - 3 hari kerja untuk aktif data Penggunanya.</string>
+    <string name="btn_registrasi">Registrasi</string>
+
+    <!-- Mahasiswa Form -->
+    <string name="form_mahasiswa_title">Form Registrasi sebagai Pengusul u/ Mahasiswa Politani Samarinda</string>
+    <string name="hint_nim">Masukan NIM Politani Samarinda</string>
+    <string name="helper_nim">Hindari Copy paste NIM, ketik secara manual.</string>
+    <string name="hint_nama_auto">Nama akan terisi otomatis</string>
+    <string name="hint_prodi_auto">Prodi akan terisi otomatis</string>
+    <string name="val_campus">Politeknik Pertanian Negeri Samarinda</string>
+    <string name="val_mahasiswa">Mahasiswa</string>
+    <string name="notice_mahasiswa">Mahasiswa selanjutnya harus menghubungi pihak Jurusan, seperti Ketua Jurusan, Sekjur, atau Koordinator Prodi untuk dapat mengaktifkan akun tersebut. Apabila memahami, maka bisa lanjutkan.</string>
+
+    <!-- Footer -->
+    <string name="copyright_footer">Copyright © Politeknik Pertanian Negeri Samarinda. SIAP-PBL.</string>
+    <string name="version_footer">Version 1.0.3</string>
+</resources>

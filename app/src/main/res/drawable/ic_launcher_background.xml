@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Gradient ungu-biru SIAP-PBL (#574F9D -> #2B70FA) -->
+    <path android:pathData="M0,0 H108 V108 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#574F9D"
+                    android:offset="0.0" />
+                <item
+                    android:color="#435CC8"
+                    android:offset="0.55" />
+                <item
+                    android:color="#2B70FA"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft top-left highlight -->
+    <path android:pathData="M0,0 H108 V108 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="28"
+                android:centerY="22"
+                android:gradientRadius="80"
+                android:type="radial">
+                <item
+                    android:color="#2EFFFFFF"
+                    android:offset="0.0" />
+                <item
+                    android:color="#00FFFFFF"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle outer hexagon watermark -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,10 L92.1,32 L92.1,76 L54,98 L15.9,76 L15.9,32 Z"
+        android:strokeColor="#1AFFFFFF"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.5" />
+</vector>

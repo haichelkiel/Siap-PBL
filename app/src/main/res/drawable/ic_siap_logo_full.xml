@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Hexagon Badge with Purple-Blue Gradient -->
+    <path
+        android:pathData="M54,7 L94.7,30.5 L94.7,77.5 L54,101 L13.3,77.5 L13.3,30.5 Z"
+        android:strokeColor="#33FFFFFF"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.2">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="95"
+                android:endY="98"
+                android:startX="13"
+                android:startY="10"
+                android:type="linear">
+                <item
+                    android:color="#574F9D"
+                    android:offset="0.0" />
+                <item
+                    android:color="#435CC8"
+                    android:offset="0.55" />
+                <item
+                    android:color="#2B70FA"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Hexagon Outline -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,19 L84.3,36.5 L84.3,71.5 L54,89 L23.7,71.5 L23.7,36.5 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.4" />
+
+    <!-- Coral Accent Spark / Bud (#F1635E) -->
+    <path
+        android:fillColor="#F1635E"
+        android:pathData="M54,31.5 A4.4,4.4 0 1,1 53.99,31.5 Z" />
+
+    <!-- Sprout Leaves -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52.8,56.5 C43.5,56.5 36.5,50.5 36.5,41.8 C45.2,41.8 51.6,47.8 52.8,56.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55.2,54.8 C56.4,45.5 62.8,39 72,39 C72,48.2 65,54.8 55.2,54.8 Z" />
+
+    <!-- Sprout Stem -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,53 L54,62.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.0" />
+
+    <!-- Approval Checkmark -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M43,66 L51,74 L66,60"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2" />
+</vector>

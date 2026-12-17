@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Panduan Penggunaan SIAP-PBL"
+            android:textColor="@color/text_title"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Sistem Informasi Aktivitas Proyek - Politeknik Pertanian Negeri Samarinda"
+            android:textColor="@color/text_muted"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="12dp"
+            android:background="@color/border_card" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. Registrasi Akun Pengusul Mahasiswa / Mitra"
+            android:textColor="@color/pbl_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:lineSpacingExtra="2dp"
+            android:text="Ketikkan NIM Politani Samarinda Anda secara manual pada menu 'Register Eksternal &gt; Mahasiswa Politani Samarinda'. Sistem akan otomatis mengenali nama dan program studi Anda. Setelah pendaftaran, hubungi Jurusan untuk aktivasi."
+            android:textColor="#374151"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="2. Login &amp; Mengajukan Usulan Proyek"
+            android:textColor="@color/pbl_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:lineSpacingExtra="2dp"
+            android:text="Pilih Jenis User, lalu Sign In dengan ID Learning / NIM dan kata sandi Anda. Buka menu 'Usulan Mhs' dan tekan '+ Usulan Baru' untuk mengisi judul, skema, latar belakang, solusi, mitra, dan calon dosen pembimbing."
+            android:textColor="#374151"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="3. Review, Revisi &amp; Publikasi Pamer.in"
+            android:textColor="@color/pbl_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:lineSpacingExtra="2dp"
+            android:text="Pantau status usulan ('Menunggu Review' -&gt; 'Disetujui' atau 'Perlu Revisi'). Jika ada catatan revisi dari Dosen/Manpro, Anda dapat langsung memperbaiki dan mengirim ulang usulan dari halaman detail. Luaran proyek akhir akan dipamerkan pada Ruang Karya Digital Pamer.in."
+            android:textColor="#374151"
+            android:textSize="13sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnClosePanduan"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/btn_primary"
+            android:text="Mengerti"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:backgroundTint="@null" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

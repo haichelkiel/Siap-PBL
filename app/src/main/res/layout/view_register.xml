@@ -1,0 +1,1175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F9"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Top Purple Header Bar (Matches Screenshots) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="#5A52A5"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <!-- Brand: SIAP-PBL -->
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="8dp"
+                android:contentDescription="Logo SIAP-PBL"
+                android:src="@drawable/ic_siap_logo_full" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SIAP-PBL"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <!-- Tab: Login -->
+            <TextView
+                android:id="@+id/btnHeaderLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="4dp"
+                android:text="Login"
+                android:textColor="#DFE2EC"
+                android:textSize="13sp" />
+
+            <!-- Tab: Register Eksternal (Active) -->
+            <TextView
+                android:id="@+id/btnHeaderRegister"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/bg_tab_active_register"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="5dp"
+                android:text="Register Eksternal"
+                android:textColor="@color/white"
+                android:textSize="13sp" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <!-- Exit icon on far right -->
+            <ImageView
+                android:id="@+id/ivHeaderExit"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:contentDescription="Exit"
+                android:src="@drawable/ic_logout" />
+        </LinearLayout>
+
+        <!-- Subheader Title & Breadcrumb (Matches Screenshots) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="12dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sistem Informasi Aktivitas Proyek"
+                    android:textColor="#2B2D42"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text="Project Based Learning"
+                    android:textColor="#888888"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⌂ Login  &gt;  Registrasi"
+                android:textColor="#6C757D"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <!-- CARD 1: Form Registrasi Pihak Eksternal (Matches Screenshots) -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="14dp"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="2dp"
+            app:cardElevation="1dp"
+            app:strokeColor="#CED4DA"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#F8F9FA"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="9dp"
+                    android:text="Form Registrasi Pihak Eksternal"
+                    android:textColor="#2B2D42"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#E9ECEF" />
+
+                <!-- Selector Row (Left Label, Right Control) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="14dp">
+
+                    <TextView
+                        android:layout_width="140dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="end"
+                        android:paddingEnd="16dp"
+                        android:text="Registrasi Sebagai"
+                        android:textColor="#2B2D42"
+                        android:textSize="12.5sp"
+                        android:textStyle="bold" />
+
+                    <Spinner
+                        android:id="@+id/spRegRole"
+                        android:layout_width="0dp"
+                        android:layout_height="34dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_spinner_register"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="30dp"
+                        android:spinnerMode="dropdown" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- CARD 2: Form Registrasi sebagai Mitra Industri (Matches Image 2) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/containerMitra"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="2dp"
+            app:cardElevation="1dp"
+            app:strokeColor="#CED4DA"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#F8F9FA"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="9dp"
+                    android:text="Form Registrasi sebagai Mitra Industri"
+                    android:textColor="#2B2D42"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#E9ECEF" />
+
+                <!-- Form Fields -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="14dp">
+
+                    <!-- Field 1: No KTP / NIK -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="No KTP / NIK"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <EditText
+                                android:id="@+id/etMitraNik"
+                                android:layout_width="match_parent"
+                                android:layout_height="34dp"
+                                android:background="@drawable/bg_input_register_red"
+                                android:hint="Masukan Nomor KTP"
+                                android:inputType="number"
+                                android:paddingHorizontal="8dp"
+                                android:textColor="#495057"
+                                android:textColorHint="#999999"
+                                android:textSize="12.5sp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:text="Masukkan 16 digit nomor KTP/NIK"
+                                android:textColor="#6C757D"
+                                android:textSize="10.5sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Field 2: Nama -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Nama"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etMitraNama"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_red"
+                            android:hint="Masukan Nama Anda"
+                            android:inputType="textPersonName"
+                            android:paddingHorizontal="8dp"
+                            android:textColor="#495057"
+                            android:textColorHint="#999999"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <!-- Field 3: Instansi / Perusahaan -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Instansi / Perusahaan"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etMitraInstansi"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_red"
+                            android:ellipsize="end"
+                            android:hint="Masukan Instansi / Perusahaan atau Unit di Politani Samarinda"
+                            android:inputType="text"
+                            android:paddingHorizontal="8dp"
+                            android:singleLine="true"
+                            android:textColor="#495057"
+                            android:textColorHint="#999999"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <!-- Field 4: Jabatan -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Jabatan"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etMitraJabatan"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_red"
+                            android:ellipsize="end"
+                            android:hint="Masukan Jabatan Anda atau Mahasiswa / Dosen (Civitas Politani)"
+                            android:inputType="text"
+                            android:paddingHorizontal="8dp"
+                            android:singleLine="true"
+                            android:textColor="#495057"
+                            android:textColorHint="#999999"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <!-- Field 5: Email -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Email"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etMitraEmail"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_red"
+                            android:hint="Masukan Email Aktif Anda"
+                            android:inputType="textEmailAddress"
+                            android:paddingHorizontal="8dp"
+                            android:textColor="#495057"
+                            android:textColorHint="#999999"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <!-- Field 6: Kata Sandi : -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Kata Sandi :"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <EditText
+                                android:id="@+id/etMitraPassword"
+                                android:layout_width="match_parent"
+                                android:layout_height="34dp"
+                                android:background="@drawable/bg_input_register_red"
+                                android:inputType="textPassword"
+                                android:paddingHorizontal="8dp"
+                                android:textColor="#495057"
+                                android:textSize="12.5sp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:text="Password: 8 letters, Uppercase, Lettercase, &amp; Number"
+                                android:textColor="#6C757D"
+                                android:textSize="10.5sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Field 7: Ulangi Kata Sandi : -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Ulangi Kata Sandi :"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etMitraPasswordRepeat"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_red"
+                            android:inputType="textPassword"
+                            android:paddingHorizontal="8dp"
+                            android:textColor="#495057"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <!-- Notice Box (Matches Image 2) -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:background="#F8F9FA"
+                        android:padding="12dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:lineSpacingExtra="2dp"
+                            android:text="Data akan menunggu persetujuan dari pihak Politeknik Pertanian Negeri Samarinda, Bapak/Ibu dapat menunggu 1 - 3 hari kerja untuk aktif data Penggunanya."
+                            android:textColor="#495057"
+                            android:textSize="11.5sp" />
+                    </LinearLayout>
+
+                    <!-- Submit Button -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnSubmitMitra"
+                        android:layout_width="match_parent"
+                        android:layout_height="36dp"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/btn_login_siap"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:stateListAnimator="@null"
+                        android:text="Registrasi"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="13sp"
+                        app:backgroundTint="@null"
+                        app:cornerRadius="3dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- CARD 3: Form Registrasi sebagai Pengusul u/ Mahasiswa Polibatam (Matches Image 3) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/containerMahasiswa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="2dp"
+            app:cardElevation="1dp"
+            app:strokeColor="#CED4DA"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#F8F9FA"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="9dp"
+                    android:text="Form Registrasi sebagai Pengusul u/ Mahasiswa Politani Samarinda"
+                    android:textColor="#2B2D42"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#E9ECEF" />
+
+                <!-- Form Fields -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="14dp">
+
+                    <!-- Field 1: NIM -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="NIM"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <EditText
+                                android:id="@+id/etMhsNim"
+                                android:layout_width="match_parent"
+                                android:layout_height="34dp"
+                                android:background="@drawable/bg_input_register_red"
+                                android:hint="Masukan NIM Politani Samarinda"
+                                android:inputType="textCapCharacters"
+                                android:paddingHorizontal="8dp"
+                                android:textColor="#495057"
+                                android:textColorHint="#999999"
+                                android:textSize="12.5sp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:text="Hindari Copy paste NIM, ketik secara manual."
+                                android:textColor="#6C757D"
+                                android:textSize="10.5sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Field 2: Nama (Auto-filled or editable if NIM baru) -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Nama"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etMhsNama"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_disabled"
+                            android:hint="Nama akan terisi otomatis"
+                            android:inputType="textPersonName"
+                            android:paddingHorizontal="8dp"
+                            android:textColor="#495057"
+                            android:textColorHint="#6C757D"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <!-- Field 3: Program Studi -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Program Studi"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etMhsProdi"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_disabled"
+                            android:hint="Prodi akan terisi otomatis"
+                            android:inputType="text"
+                            android:paddingHorizontal="8dp"
+                            android:textColor="#495057"
+                            android:textColorHint="#6C757D"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <!-- Field 4: Instansi / Perusahaan -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Instansi / Perusahaan"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etMhsInstansi"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_disabled"
+                            android:focusable="false"
+                            android:inputType="none"
+                            android:paddingHorizontal="8dp"
+                            android:text="Politeknik Pertanian Negeri Samarinda"
+                            android:textColor="#495057"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <!-- Field 5: Jabatan (Mahasiswa) -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Jabatan"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etMhsJabatan"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_disabled"
+                            android:focusable="false"
+                            android:inputType="none"
+                            android:paddingHorizontal="8dp"
+                            android:text="Mahasiswa"
+                            android:textColor="#495057"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <!-- Field 6: Email -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Email"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etMhsEmail"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_red"
+                            android:hint="Masukan Email Aktif Anda"
+                            android:inputType="textEmailAddress"
+                            android:paddingHorizontal="8dp"
+                            android:textColor="#495057"
+                            android:textColorHint="#999999"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <!-- Field 7: Kata Sandi : -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Kata Sandi :"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <EditText
+                                android:id="@+id/etMhsPassword"
+                                android:layout_width="match_parent"
+                                android:layout_height="34dp"
+                                android:background="@drawable/bg_input_register_red"
+                                android:inputType="textPassword"
+                                android:paddingHorizontal="8dp"
+                                android:textColor="#495057"
+                                android:textSize="12.5sp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:text="Password: 8 letters, Uppercase, Lettercase, &amp; Number"
+                                android:textColor="#6C757D"
+                                android:textSize="10.5sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Field 8: Ulangi Kata Sandi : -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Ulangi Kata Sandi :"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etMhsPasswordRepeat"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_red"
+                            android:inputType="textPassword"
+                            android:paddingHorizontal="8dp"
+                            android:textColor="#495057"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <!-- Notice Box (Matches Image 3) -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:background="#F8F9FA"
+                        android:padding="12dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:lineSpacingExtra="2dp"
+                            android:text="Mahasiswa selanjutnya harus menghubungi pihak Jurusan, seperti Ketua Jurusan, Sekjur, atau Koordinator Prodi di Politani Samarinda untuk dapat mengaktifkan akun tersebut. Apabila memahami, maka bisa lanjutkan."
+                            android:textColor="#495057"
+                            android:textSize="11.5sp" />
+                    </LinearLayout>
+
+                    <!-- Submit Button -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnSubmitMahasiswa"
+                        android:layout_width="match_parent"
+                        android:layout_height="36dp"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/btn_login_siap"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:stateListAnimator="@null"
+                        android:text="Registrasi"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="13sp"
+                        app:backgroundTint="@null"
+                        app:cornerRadius="3dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- CARD 4: Form Registrasi Dosen / Manpro -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/containerDosen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="2dp"
+            app:cardElevation="1dp"
+            app:strokeColor="#CED4DA"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#F8F9FA"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="9dp"
+                    android:text="Form Registrasi Dosen / Manpro Politani Samarinda"
+                    android:textColor="#2B2D42"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#E9ECEF" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="14dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="0dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="NIP / NIDN"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etDosenNip"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_red"
+                            android:hint="Masukkan NIP atau NIDN"
+                            android:inputType="number"
+                            android:paddingHorizontal="8dp"
+                            android:textColor="#495057"
+                            android:textColorHint="#999999"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Nama"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etDosenNama"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_red"
+                            android:hint="Nama lengkap beserta gelar"
+                            android:inputType="textPersonName"
+                            android:paddingHorizontal="8dp"
+                            android:textColor="#495057"
+                            android:textColorHint="#999999"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Jurusan / Unit"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etDosenUnit"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_red"
+                            android:hint="Contoh: Jurusan Teknologi &amp; Informatika"
+                            android:inputType="textCapWords"
+                            android:paddingHorizontal="8dp"
+                            android:textColor="#495057"
+                            android:textColorHint="#999999"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Email"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etDosenEmail"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_red"
+                            android:hint="Email aktif (dipakai untuk login)"
+                            android:inputType="textEmailAddress"
+                            android:paddingHorizontal="8dp"
+                            android:textColor="#495057"
+                            android:textColorHint="#999999"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Password"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etDosenPassword"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_red"
+                            android:hint="Min. 8 karakter, huruf besar, kecil, angka"
+                            android:inputType="textPassword"
+                            android:paddingHorizontal="8dp"
+                            android:textColor="#495057"
+                            android:textColorHint="#999999"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="end"
+                            android:paddingEnd="16dp"
+                            android:text="Ulangi Password"
+                            android:textColor="#2B2D42"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/etDosenPasswordRepeat"
+                            android:layout_width="0dp"
+                            android:layout_height="34dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input_register_red"
+                            android:hint="Ulangi password"
+                            android:inputType="textPassword"
+                            android:paddingHorizontal="8dp"
+                            android:textColor="#495057"
+                            android:textColorHint="#999999"
+                            android:textSize="12.5sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/bg_notice_box"
+                        android:orientation="vertical"
+                        android:padding="12dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:lineSpacingExtra="2dp"
+                            android:text="Akun dosen langsung aktif setelah registrasi. Gunakan email dan password ini untuk login dan me-review usulan mahasiswa."
+                            android:textColor="#495057"
+                            android:textSize="11.5sp" />
+                    </LinearLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnSubmitDosen"
+                        android:layout_width="match_parent"
+                        android:layout_height="36dp"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/btn_login_siap"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:stateListAnimator="@null"
+                        android:text="Registrasi"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="13sp"
+                        app:backgroundTint="@null"
+                        app:cornerRadius="3dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Spacer -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:minHeight="30dp" />
+
+        <!-- Footer (Matches web layout, Politani Samarinda branding) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="12dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Copyright © Politeknik Pertanian Negeri Samarinda. SIAP-PBL."
+                android:textColor="#6C757D"
+                android:textSize="11sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Version 1.0.3"
+                android:textColor="#6C757D"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "849672206250",
+    "project_id": "siap-pbl-politani",
+    "storage_bucket": "siap-pbl-politani.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849672206250:android:e45efcfa2baa00de5d5dd3",
+        "android_client_info": {
+          "package_name": "com.example.aplikasiaplikasiusulanmahasiswav"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrIVIL3Bi7ILu3tAep-0qdFIeBZDlrLdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
